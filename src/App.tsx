@@ -1195,6 +1195,16 @@ export default function App() {
                       <span className="text-white font-bold">Windows</span>
                     </button>
                   </div>
+                  <div className="mt-6">
+                    <a
+                      href="https://sites.google.com/view/mathsplay-beta/accueil"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-xs text-slate-400 hover:text-sky-400 underline underline-offset-4 transition-colors"
+                    >
+                      (installer version beta windows)
+                    </a>
+                  </div>
                 </div>
               )}
 
